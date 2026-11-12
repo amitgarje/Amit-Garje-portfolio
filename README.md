@@ -13,8 +13,7 @@ This is my **personal portfolio website**, designed to showcase my skills, proje
 - Showcases **projects, skills, and achievements**
 - Built using **HTML, CSS, and JavaScript** (no heavy frameworks)
 
-## Live Demo
-You can view the live portfolio [here](https://amitgarje.github.io/portfolio) (if hosted on GitHub Pages)
+
 
 ## Author
 **Amit Garje** – Computer Engineering Student | Full Stack Developer | UI/UX Designer
